@@ -1,0 +1,6 @@
+target/
+.idea/
+.vscode/
+*.iml
+package-lock.json
+src/main/resources/db.properties
